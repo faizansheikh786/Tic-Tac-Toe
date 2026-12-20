@@ -1,0 +1,86 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #0A152A;
+}
+
+span#tic {
+    color: #00E6F8;
+}
+
+span#tac {
+    color: #A86CF2;
+}
+
+span#toe {
+    color: white;
+}
+
+h1 {
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+#game {
+    width: 370px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    gap: 15px;
+    margin: auto;
+    border: 2px solid #00E6F8;
+    background-color: #152842;
+    border-radius: 10px;
+
+}
+
+#box {
+    display: flex;
+    justify-content: center;
+    font-size: 80px;
+    height: 100px;
+    /* width: 70px; */
+    border: 2px solid #00E6F8;
+    background-color: #1E2F47;
+    align-items: center;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+#player {
+    color: #C5D4ED;
+    font-size: 24px;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 20px;
+}
+
+
+#reset {
+    display: block;
+    align-items: center;
+    margin: 20px auto;
+    padding: 12px 40px;
+    /* gap:20px; */
+    font-size: 20px;
+    cursor: pointer;
+    background-color: #03C5E0;
+    color: #071525;
+    border: none;
+    border-radius: 5px;
+}
+
+#winner {
+    text-align: center;
+    color: #00E6F8;
+    font-size: 28px;
+    font-weight: bold;
+    margin-top: 15px;
+    min-height: 35px;
+}
+
+#reset:hover {
+    background-color: lightskyblue;
+}
